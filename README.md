@@ -22,5 +22,5 @@ Um aplicativo de previsão do tempo simples e elegante que consome dados em temp
 
 1. Clone este repositório:
    ```bash
-   git clone [https://github.com/TavimLacerda/weather-app.git](https://github.com/TavimLacerda/weather-app.git)
+   git clone https://github.com/TavimLacerda/weather-app.git
    ```
