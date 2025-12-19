@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>weather</title>
+    <!--css-->
+    <link rel="stylesheet" href="css/main.css" />
+    <!--fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="card">
+      <div class="search">
+        <input
+          class="input-busca"
+          type="text"
+          placeholder="enter city name"
+          spellcheck="false"
+        />
+        <button class="btn-busca">
+          <ion-icon name="search-outline"></ion-icon>
+        </button>
+      </div>
+      <div class="weather">
+        <img class="weather-icon" src="assets/img/rain.png" alt="rain-icon" />
+        <h1 class="temp">22 °C</h1>
+        <h2 class="city">New York</h2>
+        <div class="details">
+          <div class="col">
+            <img src="assets/img/humidity.png" alt="humidity-icon" />
+            <div>
+              <p class="humidity">50%</p>
+              <p class="col-name">Humidity</p>
+            </div>
+          </div>
+
+          <div class="col">
+            <img src="assets/img/wind.png" alt="wind-icon" />
+            <div>
+              <p class="wind">15 km/h</p>
+              <p class="col-name">Wind Speed</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--script js-->
+    <script src="js/script.js"></script>
+    <!--ionicons-->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>

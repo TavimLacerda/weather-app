@@ -1,0 +1,90 @@
+html {
+  font-size: 62.5%;
+  font-family: "Google Sans", sans-serif;
+}
+
+body {
+  background-color: #222;
+  font-size: 1.6rem;
+}
+.card {
+  max-width: 470px;
+  background: linear-gradient(135deg, #00feba, #5b548a);
+  color: #fff;
+  margin: 10rem auto 0;
+  border-radius: 2rem;
+  padding: 4rem 3.5rem;
+  text-align: center;
+}
+.search {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.search input {
+  border: none;
+  outline: none;
+  background: #fff;
+  color: #000;
+  padding: 1rem 2.5rem;
+  height: 6rem;
+  border-radius: 3rem;
+  flex: 1;
+  margin-right: 1.6rem;
+  font-size: 1.8rem;
+}
+.search button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: #ebfffc;
+  border-radius: 50%;
+}
+.search button ion-icon {
+  height: 5rem;
+  width: 5rem;
+  padding: 1rem;
+}
+
+/*weather*/
+
+.weather-icon {
+  width: 17rem;
+  margin-top: 3rem;
+}
+.weather h1 {
+  font-size: 8rem;
+  font-weight: 500;
+}
+.weather h2 {
+  font-size: 4.5em;
+  font-weight: 400;
+  margin-top: -1rem;
+}
+
+.details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  margin-top: 5rem;
+}
+.col {
+  display: flex;
+  align-items: center;
+  text-align: left;
+}
+.col img {
+  width: 4rem;
+  margin-right: 1rem;
+}
+.humidity,
+.wind {
+  font-size: 2.8rem;
+  font-weight: 600;
+  margin-top: -0.6px;
+}
+.col .col-name {
+  font-weight: 500;
+  margin-top: -5px;
+}
